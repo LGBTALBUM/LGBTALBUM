@@ -18,6 +18,11 @@
 
 I'm Misaka Sarina, also known as Baxter Siacone. I make music with virtual singers and build small digital worlds: tools, websites, archives, and experiments. Music is the front door; the things I make with code are another way in.
 
+```diff
+- let memories fade
++ keep a little archive
+```
+
 ## 02 / Selected projects
 
 | Project | A little about it |
@@ -34,9 +39,42 @@ Music, lyrics, old releases, forgotten pages, and unfinished ideas all belong so
 
 [Music catalogue](https://msarina.moe/music/) · [Lyrics archive](https://msarina.moe/music/lyrics/) · [Digital archive](https://msarina.moe/archive/)
 
+**A track from the archive:** [〈雨〉 (Miku Ver.)](https://msarina.moe/music/rain-2026-miku/)
+
 ## 04 / Elsewhere
 
 [Official website](https://msarina.moe/) · [VocaDB](https://vocadb.net/Ar/75285) · [YouTube](https://www.youtube.com/@MisakaSarina) · [Bluesky](https://bsky.app/profile/msarina.bluesky.siacone.art) · [SIACONE ART](https://github.com/SIACONE-ART)
+
+[Contact & collaborations](https://msarina.moe/contact/)
+
+## 05 / Studio signals
+
+<details>
+<summary>A little look inside the studio · 工作台 · スタジオ · Estudi</summary>
+<br>
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cgo%2Cts%2Castro%2Ccloudflare%2Cgit%2Clinux&amp;theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cgo%2Cts%2Castro%2Ccloudflare%2Cgit%2Clinux&amp;theme=light">
+  <img alt="C#, .NET, Go, TypeScript, Astro, Cloudflare, Git and Linux" src="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cgo%2Cts%2Castro%2Ccloudflare%2Cgit%2Clinux&amp;theme=dark" width="360">
+</picture>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=LGBTALBUM&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=02030f&amp;title_color=d9d2ff&amp;text_color=b8b3c9&amp;icon_color=8aa0ff&amp;border_color=383b58">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=LGBTALBUM&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=f4f1ec&amp;title_color=4d45a8&amp;text_color=5c5667&amp;icon_color=7856b7&amp;border_color=d4cee3">
+  <img alt="GitHub public activity statistics" src="https://github-stats-extended.vercel.app/api?username=LGBTALBUM&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=02030f&amp;title_color=d9d2ff&amp;text_color=b8b3c9&amp;icon_color=8aa0ff&amp;border_color=383b58" width="390">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=LGBTALBUM&amp;layout=compact&amp;langs_count=6&amp;bg_color=02030f&amp;title_color=d9d2ff&amp;text_color=b8b3c9&amp;icon_color=8aa0ff&amp;border_color=383b58">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=LGBTALBUM&amp;layout=compact&amp;langs_count=6&amp;bg_color=f4f1ec&amp;title_color=4d45a8&amp;text_color=5c5667&amp;icon_color=7856b7&amp;border_color=d4cee3">
+  <img alt="Languages across public repositories" src="https://github-stats-extended.vercel.app/api/top-langs?username=LGBTALBUM&amp;layout=compact&amp;langs_count=6&amp;bg_color=02030f&amp;title_color=d9d2ff&amp;text_color=b8b3c9&amp;icon_color=8aa0ff&amp;border_color=383b58" width="390">
+</picture>
+
+<sub>Public repository activity · [GitHub contributions](https://github.com/LGBTALBUM#js-contribution-activity) · Cards by [GitHub Stats Extended](https://github-stats-extended.vercel.app/) and [Skill Icons](https://skillicons.dev/)</sub>
+
+</details>
 
 ---
 
